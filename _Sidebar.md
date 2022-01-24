@@ -5,13 +5,9 @@
 [**Официальная документация к API**](https://api.easydonate.ru/)
 
 ## Установка
-[Подключение библиотеки к проекту](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project)
-* [Использование инструментов сборки](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-using-any-build-tools)
-  * [Добавление зависимости в проект с Maven](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-sdk-with-maven)
-  * [Добавление зависимости в проект с Gradle](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-sdk-with-gradle)
-* [Ручное подключение в вашей IDE](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-into-your-ide)
-  * [Подключение зависимости в Eclipse IDE](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-sdk-in-eclipse-ide-project)
-  * [Подключение зависимости в Intellij IDEA](https://github.com/EasyDonate/EasyDonate4J/wiki/Import-SDK-into-your-project#import-sdk-in-intellij-idea-project)
+[Подключение библиотеки к проекту](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project)
+* [Добавление зависимости в проект с Maven](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-maven)
+* [Добавление зависимости в проект с Gradle](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-gradle)
 
 ## Использование
 [Начало работы](https://github.com/EasyDonate/EasyDonate4J/wiki/Getting-started)
