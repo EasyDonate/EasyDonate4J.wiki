@@ -6,8 +6,8 @@
 
 ## Установка
 [Подключение библиотеки к проекту](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project)
-* [Добавление зависимости в проект с Maven](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-maven)
-* [Добавление зависимости в проект с Gradle](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-gradle)
+* [Добавление зависимости Maven](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-maven)
+* [Добавление зависимости Gradle](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-gradle)
 
 ## Использование
 [Начало работы](https://github.com/EasyDonate/EasyDonate4J/wiki/Getting-started)
