@@ -28,19 +28,19 @@
     * [[Список удачных платежей|Available-methods-API-v3#get-payments-list]]
     * [[Информация о платеже|Available-methods-API-v3#get-payment-info]]
     * [[Создание платежа|Available-methods-API-v3#create-payment]]
-  * [Работа с плагинами](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-methods-API-v3#working-with-shop-plugins)
-    * [Доплата](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#surcharge)
-    * [Последние платежи](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#last-payments)
-    * [Кастомные сообщения](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#custom-messages)
-    * [Виджет Discord канала](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#discord-widget)
-    * [Новости из сообщества ВК](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#vkontakte-news)
-    * [Виджет сообщества ВК](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#vkontakte-community-widget)
-    * [Сообщения сообщества ВК](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#vkontakte-messages-widget)
-    * [Яндекс.Метрика](https://github.com/EasyDonate/EasyDonate4J/wiki/Available-plugins-methods#yandex-metrika)
+  * [[Работа с плагинами|Available-methods-API-v3#working-with-shop-plugins]]
+    * [[Доплата|Available-methods-API-v3#surcharge-easydonate]]
+    * [[Последние платежи|Available-methods-API-v3#last-payments-easydonate]]
+    * [[Кастомные сообщения|Available-methods-API-v3#custom-messages-easydonate]]
+    * [[Виджет Discord канала|Available-methods-API-v3#community-widget-discord]]
+    * [[Виджет сообщества ВК|Available-methods-API-v3#community-widget-vkontakte]]
+    * [[Новости из сообщества ВК|Available-methods-API-v3#news-vkontakte]]
+    * [[Сообщения сообщества ВК|Available-methods-API-v3#messages-widget-vkontakte]]
+    * [[Яндекс.Метрика|Available-methods-API-v3#metrika-yandex]]
 
-[Работа с Callback API](https://github.com/EasyDonate/EasyDonate4J/wiki/Working-with-callback-api)
-* [Слушатели событий](https://github.com/EasyDonate/EasyDonate4J/wiki/Working-with-callback-api#event-listeners)
-* [Проверка подписи](https://github.com/EasyDonate/EasyDonate4J/wiki/Working-with-callback-api#signature-validation)
+[[Работа с Callback API|Working-with-Callback-API]]
+* [[Слушатели событий|Working-with-Callback-API#event-listeners]]
+* [[Проверка подписи|Working-with-Callback-API#signature-validation]]
 
 ## Готовые решения
 * [EasyPayments](https://github.com/EasyDonate/EasyPayments) - Обработчик платежей
