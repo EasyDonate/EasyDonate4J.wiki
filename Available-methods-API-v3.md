@@ -8,7 +8,7 @@
 
 # Working with shop content
 
-## Информация о магазине
+## Get shop info
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getShop())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/shop)**
@@ -27,7 +27,7 @@ if(usesShopCart) {
 }
 ```
 
-## Список товаров
+## Get products list
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getProductsList())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/products)**
@@ -40,7 +40,7 @@ ProductsList productsList = client.getProductsList();
 System.out.printf("Доступно %d продукт(ов) в магазине!", productsList.size());
 ```
 
-## Информация о товаре
+## Get product info
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getProduct(int))**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/product)**
@@ -55,7 +55,7 @@ Product product = client.getProduct(productId);
 System.out.printf("Цена товара '%s': %s", product.getName(), product.getPrice());
 ```
 
-## Список серверов
+## Get servers list
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getServersList())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/servers)**
@@ -68,7 +68,7 @@ ServersList serversList = client.getServersList();
 System.out.printf("%d сервер(а) подключено к магазину!", serversList.size());
 ```
 
-## Информация о сервере
+## Get server info
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getServer(int))**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/server)**
@@ -83,7 +83,7 @@ Server server = client.getServer(serverId);
 System.out.printf("Сервер '%s' доступен по адресу: %s:%d", server.getName(), server.getAddress(), server.getPort());
 ```
 
-## Массовые акции
+## Get mass sales list
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getMassSalesList())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/mass-sales)**
@@ -99,7 +99,7 @@ MassSalesList massSalesList = client.getMassSalesList(ActivityFlag.ONLY_ACTIVE);
 System.out.printf("Акций активно в данный момент: %d", massSalesList.size());
 ```
 
-## Список купонов
+## Get coupons list
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getCouponsList())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/coupons)**
@@ -115,7 +115,7 @@ CouponsList couponsList = client.getCouponsList(ActivityFlag.ONLY_ACTIVE);
 System.out.printf("Купонов активно в данный момент: %d", couponsList.size());
 ```
 
-## Список удачных платежей
+## Get payments list
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getPaymentsList())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/payments)**
@@ -128,7 +128,7 @@ PaymentsList paymentsList = client.getPaymentsList();
         System.out.printf("%d платежей было проведено за всё время!", paymentsList.size());
 ```
 
-## Информация о платеже
+## Get payment info
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#getPayment(int))**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/payment)**
@@ -143,7 +143,7 @@ Payment payment = client.getPayment(paymentId);
 System.out.printf("Платеж #%d был произведён игроком %s!", paymentId, payment.getCustomer());
 ```
 
-## Создание платежа
+## Create payment
 - Документация: 
 **[JavaDoc](https://javadoc.io/static/ru.easydonate.easydonate4j/api-v3/2.0.6/ru/easydonate/easydonate4j/api/v3/client/EasyDonateClient.html#createPayment())**, 
 **[Официальный сайт](https://api.easydonate.ru/shop/payment-create)**
@@ -162,7 +162,7 @@ PendingPayment pendingPayment = client.createPayment()
         .create();
 
 String url = pendingPayment.getUrl();
-System.out.printf("Оплатить покупку: %s", url);
+System.out.printf("Оплатите покупку по ссылке: %s", url);
 ```
 
 # Working with shop plugins
