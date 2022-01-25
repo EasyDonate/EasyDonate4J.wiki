@@ -18,6 +18,6 @@
 > Сообщить об ошибке или предложить идею:
 > **[ВКонтакте](https://vk.me/easydonate4j)** | **[Telegram](https://t.me/soknight)**
 >
-> **[[Домашняя страница|Home]]** | **[[Подключение к проекту|Connecting-to-project]]** | **[[Работа с SDK|Working-with-SDK]]** | **[[Реализованные методы|Available-methods]]**
+> **[[Домашняя страница|Home]]** | **[[Подключение к проекту|Connecting-to-project]]** | **[[Работа с SDK|Working-with-SDK]]** | **[[Реализованные методы|Working-with-API-v3#available-methods]]**
 > 
 > [![mavenReleaseImg]][mavenRelease] [![javadocImg]][javadoc] [![licenseImg]][license] [![issuesImg]][issues]
