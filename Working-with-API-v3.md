@@ -37,5 +37,5 @@ EasyDonateClient client = EasyDonateClient.builder()
 
 ## Available methods
 Реализованные методы API v3:
-- Работа с контентом магазина. [[(Посмотреть)|Available-methods-API-v3#shop]]
-- Работа с плагинами в магазине. [[(Посмотреть)|Available-methods-API-v3#plugins]]
+- Работа с контентом магазина. [[(Посмотреть)|Available-methods-API-v3#working-with-shop-content]]
+- Работа с плагинами в магазине. [[(Посмотреть)|Available-methods-API-v3#working-with-shop-plugins]]
