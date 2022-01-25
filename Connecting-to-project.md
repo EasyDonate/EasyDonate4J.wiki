@@ -2,15 +2,16 @@
 [mavenRelease]: https://search.maven.org/search?q=g:ru.easydonate.easydonate4j
 
 Для использования нашего SDK в своём проекте Вам необходимо подключить его как стороннюю библиотеку.<br>
-**Не забывайте**, что с версии `2.0.0` в SDK используется **[модульная система]()**!
+**Не забывайте**, что с версии `2.0.0` в SDK используется **[[модульная система|Project-modules]]**!
 
 Если Вы не имеете опыта работы с инструментами сборки Maven и Gradle, то Вы<br>
 всегда можете импортировать библиотеку вручную, средствами Вашей IDE.<br>
-Информацию об этом можно найти в интернете, а нужные JAR-файлы в [репозитории](https://mvnrepository.com/artifact/ru.easydonate.easydonate4j).
+Информацию об этом можно найти в интернете, а нужные JAR-файлы в 
+[репозитории](https://mvnrepository.com/artifact/ru.easydonate.easydonate4j).
 
 # Содержание
-* [Добавление зависимости в проект с Maven](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-maven)
-* [Добавление зависимости в проект с Gradle](https://github.com/EasyDonate/EasyDonate4J/wiki/Connecting-to-project#import-with-gradle)
+* [[Добавление зависимости в проект с Maven|Connecting-to-project#import-with-maven]]
+* [[Добавление зависимости в проект с Gradle|Connecting-to-project#import-with-gradle]]
 
 [![mavenReleaseImg]][mavenRelease]
 
