@@ -10,7 +10,7 @@
 * [[Добавление зависимости Gradle|Connecting-to-project#import-with-gradle]]
 
 ## Использование
-[[Начало работы|Getting-started]]
+[[Начало работы|Home]]
 
 [[Описание модулей|Project-modules]]
 
