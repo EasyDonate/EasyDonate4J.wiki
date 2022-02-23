@@ -39,7 +39,7 @@
     * [[Яндекс.Метрика|Available-methods-API-v3#metrika-yandex]]
 
 [[Работа с Callback API|Working-with-Callback-API]]
-* [[Слушатели событий|Working-with-Callback-API#event-listeners]]
+* [[Слушатели событий|Working-with-Callback-API#event-listening]]
 * [[Проверка подписи|Working-with-Callback-API#signature-validation]]
 
 ## Готовые решения
