@@ -12,7 +12,7 @@
 [issuesImg]: https://img.shields.io/github/issues/EasyDonate/EasyDonate4J?label=github%20issues&color=3BAF18&style=for-the-badge
 [issues]: https://github.com/EasyDonate/EasyDonate4J/issues
 
-> © 2021 [EasyDonate Community][easydonate]<br>
+> © 2022 [EasyDonate Community][easydonate]<br>
 > Спасибо за использование EasyDonate4J!
 >
 > Сообщить об ошибке или предложить идею:
