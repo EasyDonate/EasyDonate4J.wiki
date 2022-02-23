@@ -72,6 +72,54 @@ public final class CallbackApiController {
 }
 ```
 
-## Что дальше?
-Далее Вам необходимо зарегистрировать слушатели событий Callback API, как описано [[здесь|Callback-events-listening]].<br>
-И на этом обучение по работе с Callback API завершено :)
+## Event listening
+После написания кода Вашего контроллера, при помощи того же экземпляра клиента API зарегистрируйте слушатели событий.<br>
+Список всех событий можно найти в [Javadoc](https://javadoc.io/doc/ru.easydonate.easydonate4j/callback-api/latest/ru/easydonate/easydonate4j/callback/event/type/package-summary.html).
+
+Для начала создайте слушатель событий:
+```java
+public final class IncomingPaymentListener implements CallbackListener {
+
+    // помечаем метод слушателем нужного нам события
+    @Listen
+    public void onIncomingPayment(IncomingPaymentEvent event) {
+        Payment payment = event.getPayment();
+        // TODO дальнейшие действия с объектом платежа
+    }
+
+}
+```
+
+А затем зарегистрируйте его:
+```java
+// экземпляр клиента был создан ранее по инструкции выше
+CallbackApiClient client = ...;
+
+// регистрируем новый экземпляр нашего класса в качестве слушателя событий
+client.registerListener(new IncomingPaymentListener());
+```
+
+## Signature validation
+Для подтверждения входящих запросов на их подлинность необходима проверка их подписи.<br>
+Данная процедура может выполняться автоматически при обработке запросов, если эта функция была включена при создании экземпляра клиента.
+
+В ином случае Вы можете производить проверку подписи вручную:
+```java
+// десериализованный объект платежа из тела входящего запроса
+Payment payment = ...;
+
+// убедимся, что вместе с объектом пришла и подпись события
+String receivedSignature = payment.getSignature();
+if(receivedSignature == null || receivedSignature.isEmpty())
+    throw new SignatureVerificationException("There are no signature was received from the request body!");
+
+// сгенерируем свою подпись из полученных данных
+Signature signature = payment.getSignatureFromData(accessKey);
+String generatedSignature = signature.compile();
+
+// сверим полученную и заведомо подлинную подписи
+if(!receivedSignature.equalsIgnoreCase(generatedSignature))
+    throw new SignatureVerificationException("Signatures mismatch! received: '%s', generated: '%s'", receivedSignature, generatedSignature);
+
+// TODO проверка на подлинность пройдена, дальнейшие действия будут здесь...
+```
