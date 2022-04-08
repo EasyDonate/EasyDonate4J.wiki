@@ -59,6 +59,16 @@
 </dependency>
 ```
 
+**Важно!** Не забудьте зарегистрировать выбранный Вами сервис в рабочем окружении SDK!
+
+Пример регистрации выбранного сервиса:
+```java
+ApacheHttpClientService.registerIfNotRegisteredYet();      // Apache 
+JDKLegacyHttpClientService.registerIfNotRegisteredYet();   // JDK Legacy
+JDKModernHttpClientService.registerIfNotRegisteredYet();   // JDK Modern
+OkHttpClientService.registerIfNotRegisteredYet();          // OkHttp3
+```
+
 ## Реализации JSON Serialization Service
 Данный сервис используется для десериализации Java моделей из ответов от API сервера.<br>
 Именно он и преобразует JSON ответы в нужные модели, с которыми Вы далее работаете.
@@ -90,6 +100,14 @@
         </exclusion>
     </exclusions>
 </dependency>
+```
+
+**Важно!** Не забудьте зарегистрировать выбранный Вами сервис в рабочем окружении SDK!
+
+Пример регистрации выбранного сервиса:
+```java
+GsonSerializationService.registerIfNotRegisteredYet();      // GSON 
+JacksonSerializationService.registerIfNotRegisteredYet();   // Jackson
 ```
 
 ## Пример конфигурации зависимостей для плагина
@@ -127,4 +145,24 @@
         <scope>compile</scope>
     </dependency>
 </dependencies>
+```
+
+Конечно, подключить модули - ещё недостаточно.<br>
+Вам необходимо также зарегистрировать их в Вашем рабочем окружении:
+
+```java
+public final class MyAwesomePlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        // TODO primary #onEnable() logic
+        
+        // EasyDonate4J modules registration
+        GsonSerializationService.registerIfNotRegisteredYet();
+        JDKLegacyHttpClientService.registerIfNotRegisteredYet();
+
+        // TODO EasyDonate4J client instance initialization
+    }
+
+}
 ```
