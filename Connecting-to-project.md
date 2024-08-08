@@ -37,10 +37,18 @@
 Здесь, как и в случае с Maven, Вам достаточно просто добавить нужные зависимости.
 
 Например, способ подключения модуля для работы с API v3:
-```gradle
-    dependencies {
-        implementation 'ru.easydonate.easydonate4j:api-v3:VERSION'
-    }
+```groovy
+// Groovy DSL
+dependencies {
+    implementation 'ru.easydonate.easydonate4j:api-v3:VERSION'
+}
 ```
+```kotlin
+// Kotlin DSL
+dependencies {
+    implementation("ru.easydonate.easydonate4j:api-v3:VERSION")
+}
+```
+
 **ВАЖНО!** Не забудьте заменить `VERSION` на актуальную версию библиотеки.<br>
 Информацию об актуальной версии Вы можете получить, взглянув немного выше.
